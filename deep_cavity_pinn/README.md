@@ -23,6 +23,8 @@ export PYTHONPATH=$PWD/external:$PYTHONPATH
 (cd cavity2d && python selftest_v2.py)
 ```
 
+Tested from a clean install with Python 3.9, PyTorch 2.8 and pytorch-optimizer 3.11.
+
 ## Three-dimensional cavity, D/W = 5
 
 ```bash

@@ -73,7 +73,7 @@ def corner_points(n, seed, W, D, exclude):
 def main():
     argv = sys.argv[1:]
     out = Path(argv[argv.index("--out") + 1])
-    seed0 = int(argv[argv.index("--seed") + 1])
+    seed0 = int(argv[argv.index("--seed") + 1]) if "--seed" in argv else 12345   # default of train.py
     out.mkdir(parents=True, exist_ok=True)
     import torch
     import cavity
