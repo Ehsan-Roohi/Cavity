@@ -5,6 +5,9 @@ shock-wave surrogates, PINNs, and supervised neural-network comparisons.
 
 ## Contents
 
+- [`deep_cavity_pinn/`](deep_cavity_pinn/) — hard-constrained PINNs for deep lid-driven
+  cavities in two and three dimensions and for a lid-driven wedge, with the
+  OpenFOAM reference set-ups (Roohi and McDevitt).
 - `Supervised_Learning_Cavity_Re=100.ipynb` — supervised cavity-flow study.
 - `DSMC_Relaxation_Machine_Learning_*.ipynb` and `Relaxation_DSMC*.ipynb`
   — relaxation and PINN experiments.
